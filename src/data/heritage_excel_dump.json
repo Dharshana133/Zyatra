@@ -1,0 +1,394 @@
+{
+  "Karnataka": [
+    {
+      "S.No": 1,
+      "Name of Heritage Site": "Hampi (Group of Monuments)",
+      "Location (District/City)": "Hampi, Ballari District",
+      "Category": "UNESCO World Heritage (Ruins)",
+      "Timings": "6:00 AM - 6:00 PM (most monuments)",
+      "Best Time to Visit": "October to February"
+    },
+    {
+      "S.No": 2,
+      "Name of Heritage Site": "Mysore Palace",
+      "Location (District/City)": "Mysuru",
+      "Category": "Royal Palace",
+      "Timings": "10:00 AM - 5:30 PM",
+      "Best Time to Visit": "October to February (Dasara illumination in Oct)"
+    },
+    {
+      "S.No": 3,
+      "Name of Heritage Site": "Badami Cave Temples",
+      "Location (District/City)": "Badami, Bagalkot District",
+      "Category": "Rock-cut Cave Temples",
+      "Timings": "9:00 AM - 5:30 PM",
+      "Best Time to Visit": "October to February"
+    },
+    {
+      "S.No": 4,
+      "Name of Heritage Site": "Group of Monuments at Pattadakal",
+      "Location (District/City)": "Pattadakal, Bagalkot District",
+      "Category": "UNESCO World Heritage (Temples)",
+      "Timings": "6:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to February"
+    },
+    {
+      "S.No": 5,
+      "Name of Heritage Site": "Aihole Temple Complex",
+      "Location (District/City)": "Aihole, Bagalkot District",
+      "Category": "Early Chalukyan Temples",
+      "Timings": "8:30 AM - 5:30 PM",
+      "Best Time to Visit": "October to February"
+    },
+    {
+      "S.No": 6,
+      "Name of Heritage Site": "Sacred Ensembles of the Hoysalas (Belur)",
+      "Location (District/City)": "Belur, Hassan District",
+      "Category": "UNESCO World Heritage (Temple)",
+      "Timings": "7:30 AM - 8:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 7,
+      "Name of Heritage Site": "Sacred Ensembles of the Hoysalas (Halebidu)",
+      "Location (District/City)": "Halebidu, Hassan District",
+      "Category": "UNESCO World Heritage (Temple)",
+      "Timings": "8:30 AM - 5:30 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 8,
+      "Name of Heritage Site": "Sacred Ensembles of the Hoysalas (Somanathapura)",
+      "Location (District/City)": "Somanathapura, Mysuru District",
+      "Category": "UNESCO World Heritage (Temple)",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 9,
+      "Name of Heritage Site": "Bidar Fort",
+      "Location (District/City)": "Bidar",
+      "Category": "Fort",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to February"
+    },
+    {
+      "S.No": 10,
+      "Name of Heritage Site": "Chitradurga Fort",
+      "Location (District/City)": "Chitradurga",
+      "Category": "Hill Fort",
+      "Timings": "8:30 AM - 5:30 PM",
+      "Best Time to Visit": "October to February"
+    },
+    {
+      "S.No": 11,
+      "Name of Heritage Site": "Bijapur (Vijayapura) Monuments - Gol Gumbaz",
+      "Location (District/City)": "Vijayapura",
+      "Category": "Mausoleum/Islamic Architecture",
+      "Timings": "6:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to February"
+    },
+    {
+      "S.No": 12,
+      "Name of Heritage Site": "Shravanabelagola (Gommateshwara)",
+      "Location (District/City)": "Hassan District",
+      "Category": "Jain Monolith & Temple Complex",
+      "Timings": "6:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to February"
+    }
+  ],
+  "Gujarat": [
+    {
+      "S.No": 1,
+      "Name of Heritage Site": "Rani ki Vav (Queen's Stepwell)",
+      "Location (District/City)": "Patan",
+      "Category": "UNESCO World Heritage (Stepwell)",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 2,
+      "Name of Heritage Site": "Modhera Sun Temple",
+      "Location (District/City)": "Modhera, Mehsana District",
+      "Category": "Sun Temple",
+      "Timings": "7:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 3,
+      "Name of Heritage Site": "Champaner-Pavagadh Archaeological Park",
+      "Location (District/City)": "Champaner, Panchmahal District",
+      "Category": "UNESCO World Heritage (Archaeological Park)",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 4,
+      "Name of Heritage Site": "Dholavira (Harappan City)",
+      "Location (District/City)": "Khadir Bet, Kutch District",
+      "Category": "UNESCO World Heritage (Archaeological Site)",
+      "Timings": "8:00 AM - 6:00 PM (closed Fridays)",
+      "Best Time to Visit": "November to February"
+    },
+    {
+      "S.No": 5,
+      "Name of Heritage Site": "Historic City of Ahmedabad (Old City/Pols)",
+      "Location (District/City)": "Ahmedabad",
+      "Category": "UNESCO World Heritage (Historic City)",
+      "Timings": "Heritage Walk: 8:00 AM start (Swaminarayan Temple)",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 6,
+      "Name of Heritage Site": "Adalaj Stepwell (Adalaj ni Vav)",
+      "Location (District/City)": "Adalaj, Gandhinagar District",
+      "Category": "Stepwell",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 7,
+      "Name of Heritage Site": "Junagadh Fort (Uparkot)",
+      "Location (District/City)": "Junagadh",
+      "Category": "Fort",
+      "Timings": "9:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to February"
+    },
+    {
+      "S.No": 8,
+      "Name of Heritage Site": "Lakhota Fort & Lake",
+      "Location (District/City)": "Jamnagar",
+      "Category": "Fort",
+      "Timings": "9:00 AM - 6:00 PM (closed Wednesdays)",
+      "Best Time to Visit": "October to February"
+    },
+    {
+      "S.No": 9,
+      "Name of Heritage Site": "Vadnagar (Historic Town)",
+      "Location (District/City)": "Vadnagar, Mehsana District",
+      "Category": "Multi-layered Historic Town",
+      "Timings": "9:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 10,
+      "Name of Heritage Site": "Lothal (Harappan Port Town)",
+      "Location (District/City)": "Saragwala, Ahmedabad District",
+      "Category": "Archaeological Site",
+      "Timings": "9:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 11,
+      "Name of Heritage Site": "Sun Temple Complex & Sahastralinga Talav",
+      "Location (District/City)": "Patan",
+      "Category": "Temple/Stepwell Complex",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 12,
+      "Name of Heritage Site": "Sarkhej Roza",
+      "Location (District/City)": "Ahmedabad",
+      "Category": "Mosque & Mausoleum Complex",
+      "Timings": "9:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    }
+  ],
+  "Madhya Pradesh": [
+    {
+      "S.No": 1,
+      "Name of Heritage Site": "Khajuraho Group of Monuments",
+      "Location (District/City)": "Khajuraho, Chhatarpur District",
+      "Category": "UNESCO World Heritage (Temples)",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 2,
+      "Name of Heritage Site": "Sanchi Stupa",
+      "Location (District/City)": "Sanchi, Raisen District",
+      "Category": "UNESCO World Heritage (Buddhist Stupa)",
+      "Timings": "8:30 AM - 5:30 PM (Museum 10 AM-5 PM)",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 3,
+      "Name of Heritage Site": "Rock Shelters of Bhimbetka",
+      "Location (District/City)": "Raisen District",
+      "Category": "UNESCO World Heritage (Prehistoric Rock Art)",
+      "Timings": "9:00 AM - 5:00 PM (closed Fridays)",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 4,
+      "Name of Heritage Site": "Gwalior Fort",
+      "Location (District/City)": "Gwalior",
+      "Category": "Hill Fort",
+      "Timings": "8:00 AM - 6:00 PM (Sound & Light show evenings)",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 5,
+      "Name of Heritage Site": "Orchha Fort Complex",
+      "Location (District/City)": "Orchha, Niwari District",
+      "Category": "Fort & Palace Complex",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 6,
+      "Name of Heritage Site": "Mandu (Historic Monuments)",
+      "Location (District/City)": "Mandu, Dhar District",
+      "Category": "Fort & Palace Ruins",
+      "Timings": "Sunrise to Sunset (approx. 6:00 AM - 6:00 PM)",
+      "Best Time to Visit": "September to March"
+    },
+    {
+      "S.No": 7,
+      "Name of Heritage Site": "Chanderi Fort",
+      "Location (District/City)": "Chanderi, Ashoknagar District",
+      "Category": "Fort",
+      "Timings": "9:00 AM - 5:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 8,
+      "Name of Heritage Site": "Bhojpur (Bhojeshwar Temple)",
+      "Location (District/City)": "Bhojpur, Raisen District",
+      "Category": "Temple",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 9,
+      "Name of Heritage Site": "Maheshwar Fort (Ahilya Fort)",
+      "Location (District/City)": "Maheshwar, Khargone District",
+      "Category": "Fort on Narmada Ghat",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 10,
+      "Name of Heritage Site": "Bandhavgarh Fort",
+      "Location (District/City)": "Umaria District",
+      "Category": "Hill Fort",
+      "Timings": "Sunrise to Sunset (within National Park hours)",
+      "Best Time to Visit": "October to June (Park closed Jul-Sep)"
+    },
+    {
+      "S.No": 11,
+      "Name of Heritage Site": "Udayagiri Caves",
+      "Location (District/City)": "Udayagiri, Vidisha District",
+      "Category": "Rock-cut Caves",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 12,
+      "Name of Heritage Site": "Asirgarh Fort",
+      "Location (District/City)": "Burhanpur District",
+      "Category": "Hill Fort",
+      "Timings": "8:00 AM - 6:00 PM",
+      "Best Time to Visit": "October to March"
+    }
+  ],
+  "Rajasthan": [
+    {
+      "S.No": 1,
+      "Name of Heritage Site": "Amber Fort (Amer Fort)",
+      "Location (District/City)": "Amer, Jaipur District",
+      "Category": "UNESCO World Heritage (Hill Fort)",
+      "Timings": "8:00 AM - 5:30 PM (Light & Sound show evenings)",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 2,
+      "Name of Heritage Site": "Hawa Mahal",
+      "Location (District/City)": "Jaipur",
+      "Category": "Palace Facade",
+      "Timings": "9:00 AM - 4:30 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 3,
+      "Name of Heritage Site": "Jantar Mantar, Jaipur",
+      "Location (District/City)": "Jaipur",
+      "Category": "UNESCO World Heritage (Observatory)",
+      "Timings": "9:00 AM - 4:30 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 4,
+      "Name of Heritage Site": "City Palace, Jaipur",
+      "Location (District/City)": "Jaipur",
+      "Category": "Palace",
+      "Timings": "9:30 AM - 5:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 5,
+      "Name of Heritage Site": "Jaisalmer Fort (Sonar Quila)",
+      "Location (District/City)": "Jaisalmer",
+      "Category": "UNESCO World Heritage (Living Fort)",
+      "Timings": "9:00 AM - 5:00 PM (fort premises open longer, living fort)",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 6,
+      "Name of Heritage Site": "Chittorgarh Fort",
+      "Location (District/City)": "Chittorgarh",
+      "Category": "UNESCO World Heritage (Hill Fort)",
+      "Timings": "9:45 AM - 6:15 PM (Sound & Light show evenings)",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 7,
+      "Name of Heritage Site": "Kumbhalgarh Fort",
+      "Location (District/City)": "Rajsamand District",
+      "Category": "UNESCO World Heritage (Hill Fort)",
+      "Timings": "9:00 AM - 5:30 PM (Sound & Light show evenings)",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 8,
+      "Name of Heritage Site": "City Palace, Udaipur",
+      "Location (District/City)": "Udaipur",
+      "Category": "Palace Complex",
+      "Timings": "9:30 AM - 5:30 PM",
+      "Best Time to Visit": "September to March"
+    },
+    {
+      "S.No": 9,
+      "Name of Heritage Site": "Ranthambore Fort",
+      "Location (District/City)": "Sawai Madhopur District",
+      "Category": "UNESCO World Heritage (Hill Fort)",
+      "Timings": "6:00 AM - 6:00 PM (within Tiger Reserve hours)",
+      "Best Time to Visit": "October to June (Park closed Jul-Sep)"
+    },
+    {
+      "S.No": 10,
+      "Name of Heritage Site": "Jaigarh Fort",
+      "Location (District/City)": "Jaipur",
+      "Category": "Fort",
+      "Timings": "9:00 AM - 4:30 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 11,
+      "Name of Heritage Site": "Gagron Fort",
+      "Location (District/City)": "Jhalawar",
+      "Category": "UNESCO World Heritage (Hill Fort)",
+      "Timings": "9:00 AM - 5:00 PM",
+      "Best Time to Visit": "October to March"
+    },
+    {
+      "S.No": 12,
+      "Name of Heritage Site": "Mehrangarh Fort",
+      "Location (District/City)": "Jodhpur",
+      "Category": "Hill Fort",
+      "Timings": "9:00 AM - 5:00 PM",
+      "Best Time to Visit": "October to March"
+    }
+  ]
+}
